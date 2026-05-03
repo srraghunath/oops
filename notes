@@ -1,0 +1,155 @@
+objects and classes
+
+constructors
+1. same name as class
+2. no return
+3. only one time call when the constructor is created after that no
+
+1. non parametarized constructor 
+2. parametarized constructor 
+3. copy constructor 
+
+Simple Summary
+Concept	Meaning
+Abstraction	Hide details
+Encapsulation	Protect data
+Polymorphism	Many forms
+Inheritance	Reuse code
+
+
+
+JAVA DOESNT HAS DESTRUCTOR AS IT HAS GARBAGE COLLECTOR
+
+1. Polymorphism
+
+Polymorphism: FUNCTION OVERRIDING= RUN TIME , FUNCTION OVERLOADING =COMPILE TIME 
+
+FUNCTION OVERRIDING =RUN TIME (BASICALLY ERROR WILL BE DETECTED IN RUN TIME ONLY)
+FUNCTION OVERLOADING =COMPILE TIME (BASICALLY ERROR WILL BE DETECTED IN COMPILE TIME ITSELF)
+NAME SAME DIFFERENT FUNCTIONS 
+
+
+2. Inheritance
+
+1. single level
+class Shape(){
+    public void area(){
+        System.out.println("displays area");
+    }
+}
+class Triangle extends Shape { 
+    public void area(int l,int h){
+        System.out.println(1/2*l*h);
+    }
+}
+class Equilateralt extends Triangle {
+    public void area(int l,int h){
+        System.out.println(1/2*l*h);
+    }
+}
+
+2. Hierarchical Inheritance
+class Shape(){
+    public void area(){
+        System.out.println("displays area");
+    }
+}
+class Triangle extends Shape { 
+    public void area(int l,int h){
+        System.out.println(1/2*l*h);
+    }
+}
+class circle extends Shape {
+    public void area(int r){
+        System.out.println(2*3.14*r*r);
+    }
+}
+
+3. Hybrid Inheritance
+
+class Shape(){
+    public void area(){
+        System.out.println("displays area");
+    }
+}
+class Triangle extends Shape { 
+    public void area(int l,int h){
+        System.out.println(1/2*l*h);
+    }
+}
+class Equilateralt extends Triangle {
+    public void area(int l,int h){
+        System.out.println(1/2*l*h);
+    }
+}
+class circle extends Shape {
+    public void area(int r){
+        System.out.println(2*3.14*r*r);
+    }
+}
+
+4. Multiple inheritance : used by inheritance
+
+
+
+
+
+3. Encapsulation
+
+
+packaging and access modifiers
+
+packagers :
+1. buildin packagers
+import java.util.*;
+Scanner sc = new Scanner();
+sc.nextInt();
+2. custom packagers
+
+
+3. access modifiers
+public 
+private
+protected 
+default 
+
+data + function = Encapsulation
+data hiding 
+
+4.Abstraction
+to show useful impt info to the user and should not show other details
+
+
+1. abstract class to be used 
+2. to use interface 
+
+abstract class Animal {
+    Animal(){ 
+        System.out.println("animal..");
+    }
+    abstract void eat();
+}
+class horse extends Animal {
+    horse(){
+        System.out.println("horse..");
+    }
+    void eat() {
+        System.out.println("raghuuuuu..");
+    }
+}
+
+
+
+2. interface 
+interface Animal {
+    void walk();
+}
+
+interface can do multiple inheritance
+which we cant do it using inheritance as like other languages...
+
+
+
+
+
+static we can do in base class and it can be accessed by class not by objects
